@@ -66,3 +66,5 @@ Send the problem, your current stack and the engagement you have in mind.
 - Portfolio: [umer.fuhzion.com](https://umer.fuhzion.com/)
 - LinkedIn: [Umer Mughal](https://www.linkedin.com/in/umermuxhal/)
 - Email: [umermuxhal@gmail.com](mailto:umermuxhal@gmail.com)
+
+Client and employer work is described without names; source code and data stay private.
