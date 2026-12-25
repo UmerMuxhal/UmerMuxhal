@@ -16,6 +16,7 @@ My work spans API development, database design, authentication, background proce
 - **Delivery:** Docker, GitHub Actions and cloud deployment. Supporting React and TypeScript delivery where useful.
 
 ## Selected engineering work
+`Client and employer work is described without names; source code and data stay private.`
 
 ### SignalDesk workflow demo
 
@@ -23,7 +24,7 @@ A personal FastAPI demo with persisted jobs, duplicate prevention, bounded retri
 
 [Case study, walkthrough and engineering notes](https://umer.fuhzion.com/projects/signaldesk)
 
-### Plan Analytics / RANA 3
+### Plan Analytics
 
 I implemented FastAPI document processing with Azure OpenAI, Python dependency scheduling, JWT authentication using JWKS, Stripe subscriptions and Excel import/export, with supporting React and TypeScript delivery.
 
@@ -31,7 +32,7 @@ The scheduling logic handles dependency relationships, lag calculations and work
 
 [Scheduling SaaS case study](https://umer.fuhzion.com/projects/scheduling-saas)
 
-### Card payments platform
+### Fintech platform
 
 I worked across almost the whole AWS serverless backend of a European card payments platform, in Python and C#/.NET. That covered payment orchestration with acquirer routing, 3-D Secure and Apple Pay, merchant balances and payouts through several banks, Visa and Mastercard reconciliation and chargebacks, and the security layer around it: Cognito, custom authorisers, signed bank webhooks and KMS tokenisation.
 
@@ -66,5 +67,3 @@ Send the problem, your current stack and the engagement you have in mind.
 - Portfolio: [umer.fuhzion.com](https://umer.fuhzion.com/)
 - LinkedIn: [Umer Mughal](https://www.linkedin.com/in/umermuxhal/)
 - Email: [umermuxhal@gmail.com](mailto:umermuxhal@gmail.com)
-
-Client and employer work is described without names; source code and data stay private.
